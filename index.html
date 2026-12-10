@@ -427,6 +427,23 @@
     font-family: 'Share Tech Mono', monospace;
     letter-spacing: 0.08em;
   }
+  #splash .token-help {
+    pointer-events: auto;
+    max-width: 520px;
+    margin: 0 16px;
+    padding: 14px 18px;
+    border: 1px solid rgba(61,255,143,0.3);
+    border-radius: 8px;
+    background: rgba(61,255,143,0.06);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  #splash .token-help b { color: var(--accent); }
+  #splash .token-help a { color: var(--accent); }
+  #splash .token-help ol { margin: 8px 0 8px 20px; padding: 0; }
+  #splash .token-help p { margin: 0; }
+  #splash .token-help .note { color: var(--text-dim); font-size: 12px; margin-top: 6px; }
 
   /* ── PLAYBACK BAR ── */
   #playbar {
@@ -713,6 +730,17 @@
     <div id="splash">
       <div class="splash-icon">🐘</div>
       <div class="splash-text">Enter your Cesium token above to initialise the 3D globe</div>
+      <div class="token-help">
+        <p><b>Why a token?</b> The 3D globe and its terrain (hills, valleys, rivers) are streamed from Cesium ion, a free online map service. Cesium asks each user for a free personal access key, called a token.</p>
+        <p style="margin-top:8px"><b>How to get one (free, about 2 minutes):</b></p>
+        <ol>
+          <li>Go to <a href="https://ion.cesium.com/" target="_blank" rel="noopener">ion.cesium.com</a> and create a free account (or sign in).</li>
+          <li>Click <b>Access Tokens</b> in the menu.</li>
+          <li>Copy the <b>Default</b> token (a long string of letters and numbers).</li>
+          <li>Paste it into the <b>CESIUM TOKEN</b> box at the top and click <b>INITIALISE</b>.</li>
+        </ol>
+        <p class="note">The token is not saved, so paste it again each time you open the app. Keep it to yourself: it is linked to your Cesium account and its free usage allowance. This app needs an internet connection.</p>
+      </div>
     </div>
 
     <!-- PLAYBACK BAR -->
